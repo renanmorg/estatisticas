@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:34:55.009Z",
+  "updated": "2026-11-29T14:34:57.828Z",
   "items": [
     {
       "rank": 1,
@@ -53,43 +53,43 @@
     },
     {
       "rank": 6,
+      "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
+      "pct_adj": 67.6,
+      "arrow": "up",
+      "title": "Tudo Pode Ser Visto",
+      "short": "Nathan Fielder e Lance Oppenheim",
+      "category": "MELHOR DOCUMENTÁRIO",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p262_i11_w1382.jpeg"
+    },
+    {
+      "rank": 7,
       "url": "https://www.termometrooscar.com/melhor-ediccedilatildeo-de-som.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "down",
       "title": "Michael",
       "short": "John Warhurst",
       "category": "MELHOR SOM",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p356_i11_w800.jpeg"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 66,
-      "arrow": "same",
+      "arrow": "down",
       "title": "A Odisseia",
       "short": "Christopher Nolan e Emma Thomas",
       "category": "MELHOR FILME",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "url": "https://www.termometrooscar.com/melhor-filme-estrangeiro.html",
       "pct_adj": 64.6,
-      "arrow": "same",
+      "arrow": "down",
       "title": "A Bola Preta",
       "short": "Espanha",
       "category": "MELHOR FILME INTERNACIONAL",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p586_i9_w1080.jpeg"
-    },
-    {
-      "rank": 9,
-      "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
-      "pct_adj": 64.6,
-      "arrow": "same",
-      "title": "Tudo Pode Ser Visto",
-      "short": "Nathan Fielder e Lance Oppenheim",
-      "category": "MELHOR DOCUMENTÁRIO",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p262_i11_w1382.jpeg"
     },
     {
       "rank": 10,
