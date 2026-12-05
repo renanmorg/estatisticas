@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:34:52.357Z",
+  "updated": "2026-12-05T09:35:00.869Z",
   "items": [
     {
       "rank": 1,
@@ -45,7 +45,7 @@
       "rank": 5,
       "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
       "pct_adj": 72.2,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Tudo Pode Ser Visto",
       "short": "Nathan Fielder e Lance Oppenheim",
       "category": "MELHOR DOCUMENTÁRIO",
@@ -55,7 +55,7 @@
       "rank": 6,
       "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
       "pct_adj": 71.7,
-      "arrow": "down",
+      "arrow": "same",
       "title": "Devoradores de Estrelas",
       "short": "Drew Goddard",
       "category": "MELHOR ROTEIRO ADAPTADO",
