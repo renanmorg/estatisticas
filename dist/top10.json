@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-06T17:35:02.790Z",
+  "updated": "2026-12-06T18:34:47.241Z",
   "items": [
     {
       "rank": 1,
       "url": "https://www.termometrooscar.com/melhor-atriz.html",
       "pct_adj": 77.9,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Julianne Moore",
       "short": "\"The Debut\"",
       "category": "MELHOR ATRIZ",
@@ -13,23 +13,23 @@
     },
     {
       "rank": 2,
-      "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
-      "pct_adj": 74.1,
-      "arrow": "same",
-      "title": "Tudo Pode Ser Visto",
-      "short": "Nathan Fielder e Lance Oppenheim",
-      "category": "MELHOR DOCUMENTÁRIO",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p262_i11_w1382.jpeg"
-    },
-    {
-      "rank": 3,
       "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
-      "pct_adj": 74.1,
-      "arrow": "same",
+      "pct_adj": 75.7,
+      "arrow": "up",
       "title": "Toy Story 5",
       "short": "Randy Newman",
       "category": "MELHOR TRILHA SONORA",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p451_i17_w800.jpeg"
+    },
+    {
+      "rank": 3,
+      "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
+      "pct_adj": 74.1,
+      "arrow": "down",
+      "title": "Tudo Pode Ser Visto",
+      "short": "Nathan Fielder e Lance Oppenheim",
+      "category": "MELHOR DOCUMENTÁRIO",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p262_i11_w1382.jpeg"
     },
     {
       "rank": 4,
