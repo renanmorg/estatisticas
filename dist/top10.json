@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:34:47.241Z",
+  "updated": "2026-12-06T19:34:44.621Z",
   "items": [
     {
       "rank": 1,
@@ -15,7 +15,7 @@
       "rank": 2,
       "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
       "pct_adj": 75.7,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Toy Story 5",
       "short": "Randy Newman",
       "category": "MELHOR TRILHA SONORA",
@@ -25,7 +25,7 @@
       "rank": 3,
       "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
       "pct_adj": 74.1,
-      "arrow": "down",
+      "arrow": "same",
       "title": "Tudo Pode Ser Visto",
       "short": "Nathan Fielder e Lance Oppenheim",
       "category": "MELHOR DOCUMENTÁRIO",
