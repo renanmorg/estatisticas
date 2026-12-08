@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:34:50.303Z",
+  "updated": "2026-12-08T01:35:13.833Z",
   "items": [
     {
       "rank": 1,
@@ -53,33 +53,33 @@
     },
     {
       "rank": 6,
-      "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 67.2,
-      "arrow": "same",
-      "title": "A Odisseia",
-      "short": "Christopher Nolan e Emma Thomas",
-      "category": "MELHOR FILME",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
-    },
-    {
-      "rank": 7,
       "url": "https://www.termometrooscar.com/melhor-ediccedilatildeo-de-som.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Michael",
       "short": "John Warhurst",
       "category": "MELHOR SOM",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p356_i11_w800.jpeg"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Toy Story 5",
       "short": "Randy Newman",
       "category": "MELHOR TRILHA SONORA",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p451_i17_w800.jpeg"
+    },
+    {
+      "rank": 8,
+      "url": "https://www.termometrooscar.com/melhor-filme.html",
+      "pct_adj": 66.6,
+      "arrow": "down",
+      "title": "A Odisseia",
+      "short": "Christopher Nolan e Emma Thomas",
+      "category": "MELHOR FILME",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
     },
     {
       "rank": 9,
