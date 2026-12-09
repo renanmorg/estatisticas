@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T07:34:48.485Z",
+  "updated": "2026-12-09T08:34:46.553Z",
   "items": [
     {
       "rank": 1,
       "url": "https://www.termometrooscar.com/melhor-atriz.html",
       "pct_adj": 78.8,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Julianne Moore",
       "short": "\"The Debut\"",
       "category": "MELHOR ATRIZ",
@@ -15,7 +15,7 @@
       "rank": 2,
       "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
       "pct_adj": 75.7,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Tudo Pode Ser Visto",
       "short": "Nathan Fielder e Lance Oppenheim",
       "category": "MELHOR DOCUMENTÁRIO",
@@ -25,7 +25,7 @@
       "rank": 3,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 75.7,
-      "arrow": "down",
+      "arrow": "same",
       "title": "Toy Story 5",
       "short": "McKenna Harris e Andrew Stanton",
       "category": "MELHOR FILME",
