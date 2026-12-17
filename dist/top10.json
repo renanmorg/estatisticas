@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:50:07.593Z",
+  "updated": "2026-12-17T16:41:43.632Z",
   "items": [
     {
       "rank": 1,
@@ -63,6 +63,16 @@
     },
     {
       "rank": 7,
+      "url": "https://www.termometrooscar.com/store/p3785/Duna%3A_Parte_3.html",
+      "pct_adj": 66.7,
+      "arrow": "same",
+      "title": "Duna: Parte 3",
+      "short": "Paul Lambert",
+      "category": "MELHOR EFEITOS VISUAIS",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p3785_i2_w800.jpeg"
+    },
+    {
+      "rank": 8,
       "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
       "pct_adj": 66.7,
       "arrow": "same",
@@ -72,7 +82,7 @@
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p451_i17_w800.jpeg"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 66.7,
       "arrow": "same",
@@ -82,7 +92,7 @@
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p82_i19_w1011.jpeg"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "url": "https://www.termometrooscar.com/melhor-filme-estrangeiro.html",
       "pct_adj": 65.7,
       "arrow": "same",
@@ -90,16 +100,6 @@
       "short": "Espanha",
       "category": "MELHOR FILME INTERNACIONAL",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p586_i9_w1080.jpeg"
-    },
-    {
-      "rank": 10,
-      "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
-      "pct_adj": 65.4,
-      "arrow": "same",
-      "title": "A Odisseia",
-      "short": "Ludwig Göransson",
-      "category": "MELHOR TRILHA SONORA",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p441_i19_w800.jpeg"
     }
   ]
 }
