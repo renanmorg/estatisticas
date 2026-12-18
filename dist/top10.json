@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:36:50.850Z",
+  "updated": "2026-12-18T12:40:41.514Z",
   "items": [
     {
       "rank": 1,
@@ -15,7 +15,7 @@
       "rank": 2,
       "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
       "pct_adj": 79.6,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Tudo Pode Ser Visto",
       "short": "Nathan Fielder e Lance Oppenheim",
       "category": "MELHOR DOCUMENTÁRIO",
@@ -35,7 +35,7 @@
       "rank": 4,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 67.7,
-      "arrow": "down",
+      "arrow": "same",
       "title": "A Odisseia",
       "short": "Christopher Nolan e Emma Thomas",
       "category": "MELHOR FILME",
