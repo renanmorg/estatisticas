@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:34:37.416Z",
+  "updated": "2026-12-19T05:35:50.682Z",
   "items": [
     {
       "rank": 1,
@@ -33,23 +33,23 @@
     },
     {
       "rank": 4,
-      "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
-      "pct_adj": 67.2,
-      "arrow": "same",
-      "title": "Devoradores de Estrelas",
-      "short": "Drew Goddard",
-      "category": "MELHOR ROTEIRO ADAPTADO",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p219_i15_w800.jpeg"
-    },
-    {
-      "rank": 5,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 67,
-      "arrow": "same",
+      "pct_adj": 67.4,
+      "arrow": "up",
       "title": "A Odisseia",
       "short": "Christopher Nolan e Emma Thomas",
       "category": "MELHOR FILME",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
+      "pct_adj": 67.2,
+      "arrow": "down",
+      "title": "Devoradores de Estrelas",
+      "short": "Drew Goddard",
+      "category": "MELHOR ROTEIRO ADAPTADO",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p219_i15_w800.jpeg"
     },
     {
       "rank": 6,
