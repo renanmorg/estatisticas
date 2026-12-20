@@ -1,6 +1,6 @@
 window.__ceti_receive({
   "ok": true,
-  "updatedAt": "2026-12-19T02:01:32.066Z",
+  "updatedAt": "2026-12-20T02:01:33.031Z",
   "categorias": {
     "melhor-filme": {
       "display": "Melhor Filme",
