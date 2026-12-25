@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:34:44.308Z",
+  "updated": "2026-12-25T22:34:45.932Z",
   "items": [
     {
       "rank": 1,
@@ -15,7 +15,7 @@
       "rank": 2,
       "url": "https://www.termometrooscar.com/melhor-atriz.html",
       "pct_adj": 79,
-      "arrow": "down",
+      "arrow": "same",
       "title": "Julianne Moore",
       "short": "\"The Debut\"",
       "category": "MELHOR ATRIZ",
@@ -43,33 +43,33 @@
     },
     {
       "rank": 5,
-      "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 67.5,
-      "arrow": "same",
-      "title": "A Odisseia",
-      "short": "Christopher Nolan e Emma Thomas",
-      "category": "MELHOR FILME",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
-    },
-    {
-      "rank": 6,
       "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
       "pct_adj": 67.2,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Devoradores de Estrelas",
       "short": "Drew Goddard",
       "category": "MELHOR ROTEIRO ADAPTADO",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p219_i15_w800.jpeg"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "url": "https://www.termometrooscar.com/melhor-filme-estrangeiro.html",
       "pct_adj": 67.2,
-      "arrow": "same",
+      "arrow": "up",
       "title": "A Bola Preta",
       "short": "Espanha",
       "category": "MELHOR FILME INTERNACIONAL",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p586_i9_w1080.jpeg"
+    },
+    {
+      "rank": 7,
+      "url": "https://www.termometrooscar.com/melhor-filme.html",
+      "pct_adj": 67,
+      "arrow": "down",
+      "title": "A Odisseia",
+      "short": "Christopher Nolan e Emma Thomas",
+      "category": "MELHOR FILME",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
     },
     {
       "rank": 8,
