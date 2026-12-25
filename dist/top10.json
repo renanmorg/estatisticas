@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:34:45.932Z",
+  "updated": "2026-12-25T23:34:43.787Z",
   "items": [
     {
       "rank": 1,
@@ -45,7 +45,7 @@
       "rank": 5,
       "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
       "pct_adj": 67.2,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Devoradores de Estrelas",
       "short": "Drew Goddard",
       "category": "MELHOR ROTEIRO ADAPTADO",
@@ -55,7 +55,7 @@
       "rank": 6,
       "url": "https://www.termometrooscar.com/melhor-filme-estrangeiro.html",
       "pct_adj": 67.2,
-      "arrow": "up",
+      "arrow": "same",
       "title": "A Bola Preta",
       "short": "Espanha",
       "category": "MELHOR FILME INTERNACIONAL",
@@ -65,7 +65,7 @@
       "rank": 7,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 67,
-      "arrow": "down",
+      "arrow": "same",
       "title": "A Odisseia",
       "short": "Christopher Nolan e Emma Thomas",
       "category": "MELHOR FILME",
