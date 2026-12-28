@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:34:36.975Z",
+  "updated": "2026-12-28T01:34:46.410Z",
   "items": [
     {
       "rank": 1,
@@ -33,73 +33,73 @@
     },
     {
       "rank": 4,
-      "url": "https://www.termometrooscar.com/melhor-efeitos-visuais.html",
-      "pct_adj": 68.5,
-      "arrow": "same",
-      "title": "Duna: Parte 3",
-      "short": "Paul Lambert",
-      "category": "MELHOR EFEITOS VISUAIS",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p3785_i2_w800.jpeg"
-    },
-    {
-      "rank": 5,
       "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
       "pct_adj": 67.2,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Devoradores de Estrelas",
       "short": "Drew Goddard",
       "category": "MELHOR ROTEIRO ADAPTADO",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p219_i15_w800.jpeg"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "url": "https://www.termometrooscar.com/melhor-filme-estrangeiro.html",
       "pct_adj": 67.2,
-      "arrow": "same",
+      "arrow": "up",
       "title": "A Bola Preta",
       "short": "Espanha",
       "category": "MELHOR FILME INTERNACIONAL",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p586_i9_w1080.jpeg"
     },
     {
-      "rank": 7,
-      "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 67.1,
-      "arrow": "same",
-      "title": "A Odisseia",
-      "short": "Christopher Nolan e Emma Thomas",
-      "category": "MELHOR FILME",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "url": "https://www.termometrooscar.com/melhor-ediccedilatildeo-de-som.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Michael",
       "short": "John Warhurst",
       "category": "MELHOR SOM",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p356_i11_w800.jpeg"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Toy Story 5",
       "short": "Randy Newman",
       "category": "MELHOR TRILHA SONORA",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p451_i17_w800.jpeg"
     },
     {
-      "rank": 10,
+      "rank": 8,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Toy Story 5",
       "short": "McKenna Harris e Andrew Stanton",
       "category": "MELHOR FILME",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p82_i19_w1011.jpeg"
+    },
+    {
+      "rank": 9,
+      "url": "https://www.termometrooscar.com/store/p441/A_Odisseia.html",
+      "pct_adj": 66.7,
+      "arrow": "up",
+      "title": "A Odisseia",
+      "short": "Ludwig Göransson",
+      "category": "MELHOR TRILHA SONORA",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p441_i19_w800.jpeg"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.termometrooscar.com/melhor-filme.html",
+      "pct_adj": 66.6,
+      "arrow": "down",
+      "title": "A Odisseia",
+      "short": "Christopher Nolan e Emma Thomas",
+      "category": "MELHOR FILME",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
     }
   ]
 }
