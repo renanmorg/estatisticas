@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:34:50.197Z",
+  "updated": "2026-12-29T14:34:43.756Z",
   "items": [
     {
       "rank": 1,
@@ -24,8 +24,8 @@
     {
       "rank": 3,
       "url": "https://www.termometrooscar.com/melhor-diretor.html",
-      "pct_adj": 72.8,
-      "arrow": "same",
+      "pct_adj": 73.2,
+      "arrow": "up",
       "title": "Christopher Nolan",
       "short": "\"A Odisseia\"",
       "category": "MELHOR DIREÇÃO",
@@ -83,23 +83,23 @@
     },
     {
       "rank": 9,
-      "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
-      "pct_adj": 66.7,
-      "arrow": "same",
-      "title": "A Odisseia",
-      "short": "Ludwig Göransson",
-      "category": "MELHOR TRILHA SONORA",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p441_i19_w800.jpeg"
-    },
-    {
-      "rank": 10,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 66.5,
+      "pct_adj": 66.7,
       "arrow": "up",
       "title": "A Odisseia",
       "short": "Christopher Nolan e Emma Thomas",
       "category": "MELHOR FILME",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
+      "pct_adj": 66.7,
+      "arrow": "down",
+      "title": "A Odisseia",
+      "short": "Ludwig Göransson",
+      "category": "MELHOR TRILHA SONORA",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p441_i19_w800.jpeg"
     }
   ]
 }
