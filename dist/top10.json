@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:34:42.009Z",
+  "updated": "2026-12-31T16:34:47.744Z",
   "items": [
     {
       "rank": 1,
@@ -83,23 +83,23 @@
     },
     {
       "rank": 9,
+      "url": "https://www.termometrooscar.com/store/p64/Tudo_Pode_Ser_Visto.html",
+      "pct_adj": 65,
+      "arrow": "up",
+      "title": "Tudo Pode Ser Visto",
+      "short": "Nathan Fielder e Lance Oppenheim",
+      "category": "MELHOR FILME",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p64_i18_w1382.jpeg"
+    },
+    {
+      "rank": 10,
       "url": "https://www.termometrooscar.com/melhor-ediccedilatildeo-de-som.html",
       "pct_adj": 64.6,
-      "arrow": "same",
+      "arrow": "down",
       "title": "Duna: Parte 3",
       "short": "Gareth John",
       "category": "MELHOR SOM",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p359_i13_w800.jpeg"
-    },
-    {
-      "rank": 10,
-      "url": "https://www.termometrooscar.com/melhor-direccedilatildeo-de-arte.html",
-      "pct_adj": 64.6,
-      "arrow": "same",
-      "title": "Duna: Parte 3",
-      "short": "Patrice Vermette",
-      "category": "MELHOR DIREÇÃO DE ARTE",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p280_i11_w800.jpeg"
     }
   ]
 }
