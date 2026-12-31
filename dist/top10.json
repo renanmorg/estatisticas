@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:34:47.744Z",
+  "updated": "2026-12-31T17:34:48.238Z",
   "items": [
     {
       "rank": 1,
@@ -83,9 +83,9 @@
     },
     {
       "rank": 9,
-      "url": "https://www.termometrooscar.com/store/p64/Tudo_Pode_Ser_Visto.html",
+      "url": "https://www.termometrooscar.com/melhor-filme.html",
       "pct_adj": 65,
-      "arrow": "up",
+      "arrow": "same",
       "title": "Tudo Pode Ser Visto",
       "short": "Nathan Fielder e Lance Oppenheim",
       "category": "MELHOR FILME",
@@ -95,7 +95,7 @@
       "rank": 10,
       "url": "https://www.termometrooscar.com/melhor-ediccedilatildeo-de-som.html",
       "pct_adj": 64.6,
-      "arrow": "down",
+      "arrow": "same",
       "title": "Duna: Parte 3",
       "short": "Gareth John",
       "category": "MELHOR SOM",
