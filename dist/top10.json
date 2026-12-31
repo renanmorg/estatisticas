@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T04:34:41.617Z",
+  "updated": "2026-12-31T05:34:44.096Z",
   "items": [
     {
       "rank": 1,
       "url": "https://www.termometrooscar.com/melhor-documentaacuterio.html",
-      "pct_adj": 83.9,
-      "arrow": "same",
+      "pct_adj": 84.5,
+      "arrow": "up",
       "title": "Tudo Pode Ser Visto",
       "short": "Nathan Fielder e Lance Oppenheim",
       "category": "MELHOR DOCUMENTÁRIO",
@@ -33,23 +33,23 @@
     },
     {
       "rank": 4,
-      "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
-      "pct_adj": 67.2,
-      "arrow": "same",
-      "title": "Devoradores de Estrelas",
-      "short": "Drew Goddard",
-      "category": "MELHOR ROTEIRO ADAPTADO",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p219_i15_w800.jpeg"
-    },
-    {
-      "rank": 5,
       "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 67.1,
-      "arrow": "same",
+      "pct_adj": 67.2,
+      "arrow": "up",
       "title": "A Odisseia",
       "short": "Christopher Nolan e Emma Thomas",
       "category": "MELHOR FILME",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p90_i15_w947.jpeg"
+    },
+    {
+      "rank": 5,
+      "url": "https://www.termometrooscar.com/melhor-roteiro-adaptado.html",
+      "pct_adj": 67.2,
+      "arrow": "down",
+      "title": "Devoradores de Estrelas",
+      "short": "Drew Goddard",
+      "category": "MELHOR ROTEIRO ADAPTADO",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p219_i15_w800.jpeg"
     },
     {
       "rank": 6,
@@ -73,33 +73,33 @@
     },
     {
       "rank": 8,
-      "url": "https://www.termometrooscar.com/melhor-filme.html",
-      "pct_adj": 66.7,
-      "arrow": "same",
-      "title": "Toy Story 5",
-      "short": "McKenna Harris e Andrew Stanton",
-      "category": "MELHOR FILME",
-      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p82_i19_w1011.jpeg"
-    },
-    {
-      "rank": 9,
       "url": "https://www.termometrooscar.com/melhor-trilha-sonora.html",
       "pct_adj": 66.7,
-      "arrow": "same",
+      "arrow": "up",
       "title": "A Odisseia",
       "short": "Ludwig Göransson",
       "category": "MELHOR TRILHA SONORA",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p441_i19_w800.jpeg"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "url": "https://www.termometrooscar.com/melhor-ediccedilatildeo-de-som.html",
       "pct_adj": 64.6,
-      "arrow": "same",
+      "arrow": "up",
       "title": "Duna: Parte 3",
       "short": "Gareth John",
       "category": "MELHOR SOM",
       "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p359_i13_w800.jpeg"
+    },
+    {
+      "rank": 10,
+      "url": "https://www.termometrooscar.com/store/p280/Duna%3A_Parte_3.html",
+      "pct_adj": 64.6,
+      "arrow": "up",
+      "title": "Duna: Parte 3",
+      "short": "Patrice Vermette",
+      "category": "MELHOR DIREÇÃO DE ARTE",
+      "image": "https://www.termometrooscar.com/uploads/1/4/8/8/1488234/s118581882355374300_p280_i11_w800.jpeg"
     }
   ]
 }
